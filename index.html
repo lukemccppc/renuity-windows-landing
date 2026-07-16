@@ -157,6 +157,7 @@
     }
     .hero-headline span { color: white; }
     .hero-headline .hl-teal { color: #6EE0D6; }
+    .headline-mobile { display: none; }
     .hero-subhead {
       font-size: 1.1rem;
       opacity: .9;
@@ -605,6 +606,8 @@
 
       .hero { min-height: auto; }
       .hero-inner { padding: 40px 16px; }
+      .headline-full { display: none; }
+      .headline-mobile { display: inline; }
 
       .trust-bar-inner { grid-template-columns: repeat(2, 1fr); }
       .trust-stat-number { font-size: 1.5rem; }
@@ -653,8 +656,9 @@
       <div class="hero-copy">
         <div class="hero-badge">Limited Time Offer</div>
         <h1 class="hero-headline">
-          70% Off Labor on New<br>
-          Replacement Windows<br>
+          <span class="headline-full">70% Off Labor on New<br>Replacement Windows</span>
+          <span class="headline-mobile">70% Off Labor On New Windows</span>
+          <br>
           <span class="hl-teal">Any Style, Any Home</span>
         </h1>
         <p class="hero-subhead">
