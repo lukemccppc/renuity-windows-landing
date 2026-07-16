@@ -164,25 +164,12 @@
       margin-bottom: 28px;
       line-height: 1.65;
     }
-    .hero-trust-row {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
+    .hero-badges {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
     }
-    .hero-trust-chip {
-      background: rgba(255,255,255,.12);
-      border: 1px solid rgba(255,255,255,.25);
-      color: white;
-      font-size: .8rem;
-      font-weight: 600;
-      padding: 6px 14px;
-      border-radius: 20px;
-      backdrop-filter: blur(4px);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .hero-trust-chip svg { flex-shrink: 0; }
 
     /* Quote form card */
     .quote-card {
@@ -599,7 +586,7 @@
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr; padding: 48px 20px; gap: 32px; }
       .hero-copy { text-align: center; }
-      .hero-trust-row { justify-content: center; }
+      .hero-badges { margin: 0 auto; }
       .hero-subhead { margin-left: auto; margin-right: auto; }
       .quote-card { max-width: 480px; margin: 0 auto; }
 
@@ -673,20 +660,7 @@
         <p class="hero-subhead">
           Renuity's family of trusted window experts delivers custom-built, ENERGY STAR&reg; certified windows with professional installation — plus 12 months of no interest, no payments.
         </p>
-        <div class="hero-trust-row">
-          <div class="hero-trust-chip">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4z"/></svg>
-            Licensed &amp; Insured
-          </div>
-          <div class="hero-trust-chip">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
-            ENERGY STAR&reg; Certified
-          </div>
-          <div class="hero-trust-chip">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
-            Family of Trusted Brands
-          </div>
-        </div>
+        <img class="hero-badges" src="assets/img/renuity_badges.avif" alt="Renuity awards and certifications: 20 years, Remodeling Big 50, Energy Star, Guild Quality, Super Service Award" />
       </div>
 
       <!-- Quote Form -->
